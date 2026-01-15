@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta name="description" content="Noticias y recursos accesibles. Ejemplo de web accesible con HTML5 y CSS." />
+        <title>Noticias Accesibles</title>
+        <link rel="stylesheet" href="/css/styles.css" />
+    </head>
+    <body>
+        <header>
+            <h1>Noticias Accesibles</h1>
+            <nav aria-label="Navegación principal">
+                <ul>
+                    <li><a href="#noticias">Noticias</a></li>
+                    <li><a href="#recursos">Recursos</a></li>
+                    <li><a href="registro.html">Registro</a></li>
+                </ul>
+            </nav>
+        </header>
+        <main>
+            <section id="noticias" aria-labelledby="titulo-noticias">
+                <h2 id="titulo-noticias">Últimas Noticias</h2>
+                <article>
+                    <h3>La accesibilidad web mejora la experiencia de todos</h3>
+                    <img src="img/lector-de-pantalla.jpg" alt="Persona usando lector de pantalla en ordenador" />
+                    <p>
+                        La accesibilidad web permite que cualquier persona, independientemente de sus capacidades, pueda
+                        navegar y entender la información publicada en Internet.
+                    </p>
+                </article>
+                <article>
+                    <h3>Nuevo estándar WCAG 2.2 publicado</h3>
+                    <img src="img/accesibilidad2.jpg" alt="Símbolo internacional de accesibilidad sobre fondo azul" />
+                    <p>
+                        El consorcio W3C ha publicado la versión 2.2 de las pautas WCAG, mejorando los requisitos para
+                        sitios web más inclusivos.
+                    </p>
+                </article>
+                <article>
+                    <h3>Herramientas gratuitas para analizar la accesibilidad</h3>
+                    <img
+                        src="img/accesibilidad3.jpg"
+                        alt="Captura de pantalla de una herramienta de análisis de accesibilidad"
+                    />
+                    <p>
+                        Existen múltiples herramientas online, como Examinator, TAW y WAVE, que ayudan a comprobar el
+                        nivel de accesibilidad de cualquier web.
+                    </p>
+                </article>
+            </section>
+            <aside id="recursos" aria-labelledby="titulo-recursos">
+                <h2 id="titulo-recursos">Recursos útiles</h2>
+                <ul>
+                    <li>
+                        <a href="https://www.w3.org/WAI/" target="_blank" rel="noopener"
+                            >Iniciativa de Accesibilidad Web (WAI)</a
+                        >
+                    </li>
+                    <li>
+                        <a href="https://www.tawdis.net/" target="_blank" rel="noopener"
+                            >TAW - Test de Accesibilidad Web</a
+                        >
+                    </li>
+                    <li>
+                        <a href="https://wave.webaim.org/" target="_blank" rel="noopener"
+                            >WAVE - Web Accessibility Evaluation Tool</a
+                        >
+                    </li>
+                </ul>
+            </aside>
+        </main>
+        <footer>
+            <p>&copy; 2026 Alex. Sitio de ejemplo para tarea DIW.</p>
+        </footer>
+    </body>
+</html>

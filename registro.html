@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta name="description" content="Formulario de registro accesible." />
+        <title>Registro Accesible</title>
+        <link rel="stylesheet" href="/css/styles.css" />
+        <link rel="stylesheet" href="/css/register-animation.css" />
+    </head>
+    <body>
+        <header>
+            <h1>Registro de Usuario</h1>
+            <nav aria-label="Navegación principal">
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                </ul>
+            </nav>
+        </header>
+        <main>
+            <section aria-labelledby="titulo-formulario">
+                <h2 id="titulo-formulario">Formulario de Registro</h2>
+                <form action="#" method="post" aria-describedby="instrucciones-form">
+                    <p id="instrucciones-form">
+                        Todos los campos son obligatorios. El formulario es accesible y cumple criterios AAA.
+                    </p>
+                    <div>
+                        <label for="nombre">Nombre:</label>
+                        <input type="text" id="nombre" name="nombre" required autocomplete="name" />
+                    </div>
+                    <div>
+                        <label for="email">Correo electrónico:</label>
+                        <input type="email" id="email" name="email" required autocomplete="email" />
+                    </div>
+                    <div>
+                        <label for="password">Contraseña:</label>
+                        <input
+                            type="password"
+                            id="password"
+                            name="password"
+                            required
+                            aria-describedby="password-help"
+                        />
+                        <small id="password-help">Debe tener al menos 8 caracteres.</small>
+                    </div>
+                    <div>
+                        <label for="fecha">Fecha de nacimiento:</label>
+                        <input type="date" id="fecha" name="fecha" required />
+                    </div>
+                    <div>
+                        <label for="genero">Género:</label>
+                        <select id="genero" name="genero" required>
+                            <option value="">Seleccione...</option>
+                            <option value="femenino">Femenino</option>
+                            <option value="masculino">Masculino</option>
+                            <option value="otro">Otro</option>
+                            <option value="no-decir">Prefiero no decirlo</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label for="comentarios">Comentarios:</label>
+                        <textarea
+                            id="comentarios"
+                            name="comentarios"
+                            rows="3"
+                            aria-label="Comentarios adicionales"
+                        ></textarea>
+                    </div>
+                    <div>
+                        <button type="submit">Registrarse</button>
+                    </div>
+                </form>
+            </section>
+        </main>
+        <footer>
+            <p>&copy; 2026 Alex. Formulario accesible para tarea DIW.</p>
+        </footer>
+        <script src="/js/register-animation.js"></script>
+    </body>
+</html>
